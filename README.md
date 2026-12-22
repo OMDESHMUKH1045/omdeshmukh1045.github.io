@@ -1,2 +1,5 @@
-# omdeshmukh1045.github.io
-Om Deshmukh’s developer portfolio · Software, data science and applied AI
+# Om Deshmukh · Developer portfolio
+
+[Live portfolio](https://omdeshmukh1045.github.io/)
+
+Six projects in software engineering, data science and applied AI. Open index.html locally to preview the site. No build step or dependencies required.
